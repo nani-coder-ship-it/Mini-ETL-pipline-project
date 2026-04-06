@@ -1,0 +1,31 @@
+order_id,customer_name,product,quantity,unit_price,total_amount,order_date,delivery_date
+1,Alice Johnson,Laptop,1,1200.00,1200.00,2024-01-15,2024-01-18
+2,Bob Smith,Mouse,5,25.00,125.00,2024-01-16,2024-01-17
+3,Charlie Brown,Keyboard,2,75.00,150.00,2024-01-17,2024-01-19
+4,Diana Prince,,1,800.00,800.00,2024-01-18,2024-01-20
+5,Eve Wilson,Monitor,3,350.00,1050.00,2024-01-19,2024-01-21
+6,Frank Castle,Webcam,2,60.00,,2024-01-20,2024-01-22
+7,Grace Hopper,Speaker Set,1,150.00,150.00,2024-01-21,2024-01-23
+8,Henry Davis,USB Cable,10,5.00,50.00,2024-01-22,2024-01-24
+9,Iris Lee,Headphones,4,85.00,340.00,2024-01-23,
+10,Jack Wilson,Laptop,1,1200.00,1200.00,2024-01-24,2024-01-26
+11,Karen White,Mouse,3,25.00,75.00,2024-01-25,2024-01-27
+12,Leo Martinez,Keyboard,,75.00,150.00,2024-01-26,2024-01-28
+13,Megan Fox,Monitor,2,350.00,700.00,2024-01-27,2024-01-29
+14,Nathan Drake,Webcam,1,60.00,60.00,2024-01-28,2024-01-30
+15,Olivia Stone,Speaker Set,2,150.00,300.00,2024-01-29,2024-01-31
+16,Patrick Wilson,USB Cable,8,5.00,40.00,2024-01-30,2024-02-01
+17,Quinn Adams,Headphones,3,85.00,255.00,2024-01-31,2024-02-02
+18,Rachel Green,Laptop,1,1200.00,1200.00,2024-02-01,2024-02-03
+19,Sam Winchester,Mouse,6,25.00,150.00,2024-02-02,2024-02-04
+20,Tara Reid,Keyboard,2,75.00,150.00,2024-02-03,2024-02-05
+21,Uma Thurman,Monitor,1,,350.00,2024-02-04,2024-02-06
+22,Victor Frankenstein,Webcam,2,60.00,120.00,2024-02-05,2024-02-07
+23,Wendy Darling,Speaker Set,3,150.00,450.00,2024-02-06,2024-02-08
+24,Xavier Prince,USB Cable,5,5.00,25.00,2024-02-07,2024-02-09
+25,Yara Sofia,Headphones,2,85.00,170.00,2024-02-08,2024-02-10
+26,Zoe Brown,Laptop,,1200.00,1200.00,2024-02-09,2024-02-11
+27,Adam Smith,Mouse,4,25.00,100.00,2024-02-10,2024-02-12
+28,Bella Swan,Keyboard,1,75.00,75.00,2024-02-11,2024-02-13
+29,Chris Evans,Monitor,2,350.00,700.00,2024-02-12,2024-02-14
+30,Diana Spencer,Webcam,3,60.00,180.00,2024-02-13,2024-02-15
